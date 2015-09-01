@@ -2,9 +2,11 @@
 
 [This changeset](https://github.com/renterup/jquery-datatables-rails/compare/94c8749...eceb6e8) allows you to specify a value for a "col-width" attribute on each &lt;th&gt; element. Then, the column widths will automatically adjust when columns appear / disappear based on your responsive settings.
 
-Unfortunately, I can't remember the catalyst for this change vs. whatever the extension does by default. But I do remember that it creates (little-known) &lt;colgroup&gt; and child &lt;col&gt; elements under-the-hood. In fact, it looks like the way this works is NOT supported by HTML5, because width attributes on &lt;col&gt; elements are no longer supported, BUT I do remember testing it across many browsers.
+Unfortunately, I can't remember the catalyst for this change vs. whatever the extension does by default. 
 
-I think the reason we did this had something to do with the columns' contents wrapping vs truncating, but I can't be sure (terrible, I know... old age sucks).
+I *think* the reason we did this had something to do with the columns' contents wrapping vs truncating, but I can't be sure (terrible, I know... old age sucks).
+
+I do remember that it creates (little-known) &lt;colgroup&gt; and child &lt;col&gt; elements under-the-hood. In fact, it looks like the way this works is NOT supported by HTML5, because width attributes on &lt;col&gt; elements are no longer supported, BUT we did test it across many browsers and devices.
 
 ### Example:
 
